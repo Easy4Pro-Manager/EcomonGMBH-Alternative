@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <!-- Exact background color -->
+  <rect width="1200" height="400" fill="#110b44"/>
+  
+  <!-- Grid background -->
+  <g stroke="#1a1260" stroke-width="0.5" opacity="0.3">
+    <!-- Horizontal lines -->
+    <g>
+      <line x1="0" y1="40" x2="1200" y2="40"/>
+      <line x1="0" y1="80" x2="1200" y2="80"/>
+      <line x1="0" y1="120" x2="1200" y2="120"/>
+      <line x1="0" y1="160" x2="1200" y2="160"/>
+      <line x1="0" y1="200" x2="1200" y2="200"/>
+      <line x1="0" y1="240" x2="1200" y2="240"/>
+      <line x1="0" y1="280" x2="1200" y2="280"/>
+      <line x1="0" y1="320" x2="1200" y2="320"/>
+      <line x1="0" y1="360" x2="1200" y2="360"/>
+    </g>
+    
+    <!-- Vertical lines -->
+    <g>
+      <line x1="100" y1="0" x2="100" y2="400"/>
+      <line x1="200" y1="0" x2="200" y2="400"/>
+      <line x1="300" y1="0" x2="300" y2="400"/>
+      <line x1="400" y1="0" x2="400" y2="400"/>
+      <line x1="500" y1="0" x2="500" y2="400"/>
+      <line x1="600" y1="0" x2="600" y2="400"/>
+      <line x1="700" y1="0" x2="700" y2="400"/>
+      <line x1="800" y1="0" x2="800" y2="400"/>
+      <line x1="900" y1="0" x2="900" y2="400"/>
+      <line x1="1000" y1="0" x2="1000" y2="400"/>
+      <line x1="1100" y1="0" x2="1100" y2="400"/>
+    </g>
+  </g>
+  
+  <!-- Dotted wave pattern (matching top of website) -->
+  <g>
+    <!-- Left side dotted wave -->
+    <g fill="#2a1d8a" opacity="0.6">
+      <circle cx="80" cy="90" r="1.5"/>
+      <circle cx="85" cy="93" r="1.5"/>
+      <circle cx="90" cy="96" r="1.5"/>
+      <circle cx="95" cy="99" r="1.5"/>
+      <circle cx="100" cy="102" r="1.5"/>
+      <circle cx="105" cy="105" r="1.5"/>
+      <circle cx="110" cy="108" r="1.5"/>
+      <circle cx="115" cy="111" r="1.5"/>
+      <circle cx="120" cy="114" r="1.5"/>
+      <circle cx="125" cy="117" r="1.5"/>
+      <circle cx="130" cy="120" r="1.5"/>
+      <circle cx="135" cy="123" r="1.5"/>
+      <circle cx="140" cy="126" r="1.5"/>
+      <circle cx="145" cy="129" r="1.5"/>
+      <circle cx="150" cy="132" r="1.5"/>
+      <circle cx="155" cy="135" r="1.5"/>
+      <circle cx="160" cy="138" r="1.5"/>
+      <circle cx="165" cy="141" r="1.5"/>
+      <circle cx="170" cy="143" r="1.5"/>
+      <circle cx="175" cy="145" r="1.5"/>
+      <circle cx="180" cy="147" r="1.5"/>
+      <circle cx="185" cy="148" r="1.5"/>
+      <circle cx="190" cy="149" r="1.5"/>
+      <circle cx="195" cy="149" r="1.5"/>
+      <circle cx="200" cy="149" r="1.5"/>
+      <circle cx="205" cy="149" r="1.5"/>
+      <circle cx="210" cy="148" r="1.5"/>
+      <circle cx="215" cy="147" r="1.5"/>
+      <circle cx="220" cy="146" r="1.5"/>
+      <circle cx="225" cy="144" r="1.5"/>
+      <circle cx="230" cy="142" r="1.5"/>
+      <circle cx="235" cy="139" r="1.5"/>
+    </g>
+    
+    <!-- Right side dotted wave -->
+    <g fill="#2a1d8a" opacity="0.6">
+      <circle cx="880" cy="90" r="1.5"/>
+      <circle cx="885" cy="93" r="1.5"/>
+      <circle cx="890" cy="96" r="1.5"/>
+      <circle cx="895" cy="99" r="1.5"/>
+      <circle cx="900" cy="102" r="1.5"/>
+      <circle cx="905" cy="105" r="1.5"/>
+      <circle cx="910" cy="108" r="1.5"/>
+      <circle cx="915" cy="111" r="1.5"/>
+      <circle cx="920" cy="114" r="1.5"/>
+      <circle cx="925" cy="117" r="1.5"/>
+      <circle cx="930" cy="120" r="1.5"/>
+      <circle cx="935" cy="123" r="1.5"/>
+      <circle cx="940" cy="126" r="1.5"/>
+      <circle cx="945" cy="129" r="1.5"/>
+      <circle cx="950" cy="132" r="1.5"/>
+      <circle cx="955" cy="135" r="1.5"/>
+      <circle cx="960" cy="138" r="1.5"/>
+      <circle cx="965" cy="141" r="1.5"/>
+      <circle cx="970" cy="143" r="1.5"/>
+      <circle cx="975" cy="145" r="1.5"/>
+      <circle cx="980" cy="147" r="1.5"/>
+      <circle cx="985" cy="148" r="1.5"/>
+      <circle cx="990" cy="149" r="1.5"/>
+      <circle cx="995" cy="149" r="1.5"/>
+      <circle cx="1000" cy="149" r="1.5"/>
+      <circle cx="1005" cy="149" r="1.5"/>
+      <circle cx="1010" cy="148" r="1.5"/>
+      <circle cx="1015" cy="147" r="1.5"/>
+      <circle cx="1020" cy="146" r="1.5"/>
+      <circle cx="1025" cy="144" r="1.5"/>
+      <circle cx="1030" cy="142" r="1.5"/>
+      <circle cx="1035" cy="139" r="1.5"/>
+    </g>
+
+    <!-- Center area dotted pattern -->
+    <g fill="#2a1d8a" opacity="0.5">
+      <circle cx="520" cy="70" r="1.2"/>
+      <circle cx="530" cy="73" r="1.2"/>
+      <circle cx="540" cy="77" r="1.2"/>
+      <circle cx="550" cy="82" r="1.2"/>
+      <circle cx="560" cy="88" r="1.2"/>
+      <circle cx="570" cy="95" r="1.2"/>
+      <circle cx="580" cy="102" r="1.2"/>
+      <circle cx="590" cy="110" r="1.2"/>
+      <circle cx="600" cy="117" r="1.2"/>
+      <circle cx="610" cy="123" r="1.2"/>
+      <circle cx="620" cy="128" r="1.2"/>
+      <circle cx="630" cy="132" r="1.2"/>
+      <circle cx="640" cy="135" r="1.2"/>
+      <circle cx="650" cy="137" r="1.2"/>
+      <circle cx="660" cy="138" r="1.2"/>
+      <circle cx="670" cy="137" r="1.2"/>
+      <circle cx="680" cy="135" r="1.2"/>
+      <circle cx="690" cy="132" r="1.2"/>
+      <circle cx="700" cy="128" r="1.2"/>
+      <circle cx="710" cy="123" r="1.2"/>
+      <circle cx="720" cy="117" r="1.2"/>
+      <circle cx="730" cy="110" r="1.2"/>
+      <circle cx="740" cy="102" r="1.2"/>
+      <circle cx="750" cy="95" r="1.2"/>
+      <circle cx="760" cy="88" r="1.2"/>
+      <circle cx="770" cy="82" r="1.2"/>
+      <circle cx="780" cy="77" r="1.2"/>
+      <circle cx="790" cy="73" r="1.2"/>
+      <circle cx="800" cy="70" r="1.2"/>
+    </g>
+  </g>
+  
+  <!-- Wave elements -->
+  <g fill="none" stroke="#2a1d8a" stroke-width="1.5">
+    <path d="M-100,280 C50,230 150,330 300,290 C450,250 500,350 650,320 C800,290 950,220 1100,250 C1250,280 1350,230 1500,260" />
+    <path d="M-100,260 C50,210 150,310 300,270 C450,230 500,330 650,300 C800,270 950,200 1100,230 C1250,260 1350,210 1500,240" />
+  </g>
+  
+  <g fill="none" stroke="#3929af" stroke-width="1">
+    <path d="M-100,240 C50,190 150,290 300,250 C450,210 500,310 650,280 C800,250 950,180 1100,210 C1250,240 1350,190 1500,220" />
+    <path d="M-100,220 C50,170 150,270 300,230 C450,190 500,290 650,260 C800,230 950,160 1100,190 C1250,220 1350,170 1500,200" />
+  </g>
+  
+  <!-- More detailed wave contours -->
+  <g fill="none" stroke="#4b3bd0" stroke-width="0.8" opacity="0.6">
+    <path d="M-100,320 C0,300 100,340 200,320 C300,300 400,280 500,300 C600,320 700,280 800,260 C900,240 1000,260 1100,280 C1200,300 1300,280 1400,300" />
+    <path d="M-100,340 C0,320 100,360 200,340 C300,320 400,300 500,320 C600,340 700,300 800,280 C900,260 1000,280 1100,300 C1200,320 1300,300 1400,320" />
+    <path d="M-100,360 C0,340 100,380 200,360 C300,340 400,320 500,340 C600,360 700,320 800,300 C900,280 1000,300 1100,320 C1200,340 1300,320 1400,340" />
+  </g>
+  
+  <!-- Glowing accent elements -->
+  <circle cx="920" cy="150" r="8" fill="#6a50ff" opacity="0.8">
+    <animate attributeName="opacity" values="0.5;0.8;0.5" dur="4s" repeatCount="indefinite" />
+  </circle>
+  
+  <circle cx="300" cy="220" r="6" fill="#5e46f0" opacity="0.7">
+    <animate attributeName="opacity" values="0.4;0.7;0.4" dur="3.5s" repeatCount="indefinite" />
+  </circle>
+  
+  <circle cx="680" cy="270" r="5" fill="#7a60ff" opacity="0.6">
+    <animate attributeName="opacity" values="0.3;0.6;0.3" dur="5s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Subtle polygon shapes -->
+  <polygon points="280,90 300,110 280,130 260,110" fill="#2d1e8e" opacity="0.3" />
+  <polygon points="850,180 865,195 850,210 835,195" fill="#362799" opacity="0.25" />
+  <polygon points="1350,130 1365,145 1350,160 1335,145" fill="#2d1e8e" opacity="0.3" transform="translate(-880,0)" />
+  <polygon points="480,250 500,270 480,290 460,270" fill="#251780" opacity="0.2" />
+</svg>

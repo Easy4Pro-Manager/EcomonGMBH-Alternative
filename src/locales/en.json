@@ -1,0 +1,771 @@
+{
+  "home": "Home",
+  "separator": "Values",
+  "welcome": {
+    "title": "AI-Powered ESG & Sustainability Solutions for a Greener Future",
+    "description": [
+      "At EcomonGMBH we are driven by a clear determination to deliver AI solutions that enhance Environmental, Social, and Governance (ESG) management, and reporting.",
+      "Our commitment to excellence ensures outstanding professionalism and reliability, fostering a culture of sustainability and innovation across Austria. We are building a future where businesses succeed while creating lasting, positive change for the planet and society."
+    ],
+    "buttons": [
+      {
+        "text": "Explore Solutions",
+        "link": "/use-cases",
+        "color": "primary",
+        "outline": false,
+        "icon": "arrow_forward"
+      },
+      {
+        "text": "Contact Our Team",
+        "link": "/contact",
+        "color": "secondary",
+        "outline": true,
+        "icon": "mail"
+      }
+    ]
+  },
+  "compliant": "Compliant",
+  "values": {
+    "values": [
+      {
+        "icon": "sustainability.webp",
+        "iconAlt": "Sustainability Icon",
+        "color": "#21ba45",
+        "buttonColor": "green-8",
+        "title": "Sustainability",
+        "description": "We are committed to driving sustainable progress — not only through the solutions we provide but also by embedding these principles into our own operations. Our goal is to equip organizations with the tools they need to reduce their environmental footprint, adopt responsible business practices, and play an active role in building a greener, more equitable future."
+      },
+      {
+        "icon": "integrity.webp",
+        "iconAlt": "Integrity Icon",
+        "color": "#1976d2",
+        "buttonColor": "primary",
+        "title": "Integrity",
+        "description": "We operate with honesty, openness, and responsibility at the core of everything we do. By staying true to the highest ethical principles, we build lasting trust with the communities we support, the partners we collaborate with, and the organizations we serve. United by a shared purpose, we focus on creating lasting impact and driving genuine, sustainable transformation."
+      },
+
+      {
+        "icon": "ethics.webp",
+        "iconAlt": "Ethics Icon",
+        "color": "yellow",
+        "buttonColor": "amber-8",
+        "title": "Ethics",
+        "description": "We believe technology should drive positive change. Our AI-driven solutions are designed with a commitment to ethics, prioritizing fairness, safeguarding human rights, and ensuring the responsible use of data — all to create value for people and society."
+      }
+    ],
+    "buttons": "Learn More",
+    "description": "Our Core Principles"
+  },
+  "aboutTitle": "About Us",
+  "aboutDescription": [
+    "EcomonGMBH is a Germany-based software intelligence company, providing accessible AI-powered tools to support organisations in sustainability management.",
+    "We combine advanced technology with a strong commitment to sustainability, integrity, and ethics, ensuring our solutions are transparent, responsible, and easy to use.",
+    "We empower organizations of every size to measure, manage, and reduce their environmental impact with confidence and clarity. Our sustainability management software delivers a unified, powerful platform to track carbon emissions, energy consumption, waste, water, and all key sustainability metrics.",
+    "Through seamless data automation, real-time analytics, and actionable insights, we enable businesses to make smarter decisions, maintain compliance with global standards, and reach their sustainability goals faster."
+  ],
+  "aboutParagraphs": [
+    "EcomonGMBH is your one-stop software-solution partner to manage your environmental objectives and key results (OKRs) using ECOMON, and to report on your performance through CSRD-ESRS compliant ESG reports with FIESDA.",
+    "Our Artificial Intelligence software are designed to empower German companies with cutting-edge technological capabilities. By integrating our AI SaaS solutions, businesses can seamlessly transform sustainability initiatives into tangible and impactful outcomes. Our AI-based SaaS optimise operations, reduce environmental footprints, implement efficient resource management, enhance stakeholder engagement, promote transparency, and ensure compliance with ethical standards and EU legislation.",
+    "Our technology ensures that companies not only meet but can exceed sustainability goals, providing a competitive edge in the market and achieving a harmonious balance between profitability and responsibility."
+  ],
+  "ecomon": {
+    "header": "ECOMON",
+    "productDescription": "<ul><li><strong>ECOMON</strong> is a <strong>flexible, AI-powered objectives and key results (OKR) management platform</strong> built to implement sustainability strategies and track progress toward ESG goals with clarity and efficiency. Users can set objectives, define measurable key results (targets) linked to metrics or KPIs, and connect optional supporting initiatives to evaluate progress.</li><li><strong>Structure performance data</strong> with <strong>flexible metric and KPI configurations</strong>—track site-level or group-level metrics across multiple timeframes and reporting structures. Combine metrics into groups or consolidate them into single KPIs to enable detailed and scalable ESG performance monitoring.</li><li><strong>Enhance performance visibility</strong> with <strong>AI-powered features</strong> such as distance-to-target analytics, predictive performance forecasting, and a conversational chatbot providing real-time, in-depth ESG insights.</li><li><strong>Manage progress seamlessly</strong> with <strong>integrated management tools</strong> and a central dashboard for assigning responsibilities, setting deadlines, and tracking initiatives for OKR achievement. ECOMON further streamlines ESG data collection, notifications, and performance updates through no-code workflow automation and seamless integrations with Google Workspace, Slack, Asana, Notion, and OpenAI.</li></ul>",
+    "imageSrc": "ecomon_transparent.svg",
+    "imageAlt": "ECOMON Image",
+    "hoverImageSrc": "ecomon-tile-design.svg",
+    "hoverImageAlt": "ECOMON Image",
+    "additionalParagraphs": [
+      "<strong>ECOMON</strong> provides a <strong>flexible workflow management and business process automation system</strong>. Powered by advanced enterprise-grade integration components, it connects seamlessly with a wide range of software and data platforms such as Google Workspace, Slack, Asana, OpenAI, Notion, and more. Key processes—including data collection, notifications, and key result progress updates—can be executed smoothly and reliably. The automation engine is fully configurable and extensible, all without any coding."
+    ]
+  },
+  "ecomonBenefitsTitle": "ECOMON Benefits",
+  "ecomonBenefitsListItems": [
+    "<strong>Flexible Environmental and Sustainability Performance Tracking & Management</strong><ul><li>Define environmental performance metrics and KPIs to monitor and manage sustainability performance.</li><li>Combine multiple metrics into KPIs across any timeframe and categorize them by business site or at a consolidated business level.</li><li>Collect and store data in line with your chosen categorization (e.g., energy consumption KPI broken down by source and by business site).</li><li>Extend flexibility to track social and governance metrics and KPIs alongside environmental ones.</li></ul>",
+    "<strong>OKRs: Objectives, Targets, and Initiative Management for KPIs</strong><ul><li>Define objectives with linked targets and/or initiatives for your KPIs and monitor progress with full transparency.</li></ul>",
+    "<strong>Integrated Responsibility & Deadline Management</strong><ul><li>Assign and manage responsibilities, deadlines, and progress reviews seamlessly, ensuring accountability in achieving sustainability objectives, targets, and supporting initiatives.</li></ul>",
+    "<strong>AI-Powered Analytics</strong><ul><li>ECOMON integrates advanced AI and machine learning capabilities to deliver actionable insights:</li><ul><li>Semantic search across unstructured company data for quick retrieval of relevant information.</li><li>Predict KPI performance based on historical trends.</li><li>Forecast the likelihood of meeting or missing targets and objectives by set deadlines.</li><li>Suggest data-driven actions through predictive analytics to optimize OKR achievement.</li></ul></ul>",
+    "<strong>No-Code Workflow Automation</strong><ul><li>Easily create and customize automated processes with a visual editor—no coding required:</li><ul><li>Automate repetitive tasks such as data collection from external sources and repositories (Google Drive, Jira, Slack, Asana).</li><li>Synchronize updates across platforms and trigger automated notifications when milestones are reached.</li><li>Streamline operations with prebuilt templates or custom workflows.</li><li>Leverage AI-driven triggers and actions for added efficiency.</li><li>Access on-demand support with an integrated AI chatbot.</li></ul></ul>",
+    "<strong>Integrated Data Storage and Repository</strong><ul><li>Upload, store, and manage documents and performance data in one secure location.</li><li>Track updates to metrics and KPIs, with the ability to recover and restore historical performance data.</li></ul>",
+    "<strong>Performance Reports</strong><ul><li>Navigate interactive performance reports and graphs, ready to use in your sustainability reports.</li></ul>"
+  ],
+
+  "fiesda": {
+    "header": "FIESDA",
+    "productDescription": "<ul><li><strong>FIESDA</strong> is a next-generation, AI-powered ESG reporting solution delivered through a flexible web application. It streamlines the creation of CSRD–ESRS– and VSME-compliant reports</strong>, while also enabling customised ESG reports tailored to your organisation’s needs.</li><li><strong>Streamline ESG reporting</strong> with advanced AI capabilities for document management, intelligent search, automated disclosure generation, and comprehensive reporting support.</li><li><strong>Take control of the reporting process</strong> by assigning responsibilities, setting deadlines, and tracking progress through FIESDA’s integrated management dashboard.</li><li><strong>Transform your ESG reporting</strong> with <strong>FIESDA</strong> —where innovation meets professionalism and reliability.</li></ul>",
+    "imageSrc": "fiesda_transparent.svg",
+    "imageAlt": "FIESDA Image",
+    "hoverImageSrc": "fiesda-tile-design.svg",
+    "hoverImageAlt": "FIESDA Image"
+  },
+  "fiesdaBenefitsTitle": "FIESDA Benefits",
+  "fiesdaBenefitsListItems": [
+    "<strong>CSRD & ESRS Compliance Made Simple</strong><ul><li>Effortlessly meet EU CSRD and ESRS reporting requirements.</li><li>Access integrated user guidance covering disclosure requirements, topical ESG standards, reporting issues, and performance metric calculations.</li></ul>",
+    "<strong>Custom ESG Reports</strong><ul><li>Create tailored ESG reports for stakeholders, including supply chain partners and investors.</li></ul>",
+    "<strong>Flexible Reporting Formats</strong><ul><li>Export reports in multiple formats—XBRL, DOCX, HTML, and PDF—for full compatibility with diverse reporting needs.</li></ul>",
+    "<strong>Double Materiality Assessments with Stakeholder Engagement</strong><ul><li>Assess ESG impacts, risks, and opportunities, as well as their financial implications, using a customizable scoring system and stakeholder questionnaires.</li><li>Define material ESG issues and impacts with CSRD–ESRS–aligned double materiality analytics, or perform custom assessments.</li></ul>",
+    "<strong>Full Control of the Reporting Process</strong><ul><li>Manage responsibilities, deadlines, and progress reviews through FIESDA’s integrated management dashboard.</li><li>Track completion of reporting sections and disclosures on material issues, and sign off once finalized.</li></ul>",
+    "<strong>AI-Powered Integration</strong><ul><li>Use semantic search across unstructured company data to quickly find relevant information.</li><li>Automate document and data classification according to CSRD and other ESG taxonomies for structured, streamlined reporting.</li><li>Generate tailored text summaries and reporting sections specifically for the ESG domain.</li><li>Access real-time support with an AI chatbot assistant.</li></ul>",
+    "<strong>Integrated Data Storage and Repository</strong><ul><li>Upload, store, and manage documents and data in one secure platform.</li><li>Track report changes, recover prior versions, and restore previous content with ease.</li></ul>"
+  ],
+  "topBar": {
+    "aboutUs": "About Us",
+    "slogan": "Empowering organizations to thrive responsibly.",
+    "blog": "Sustainability Insights",
+    "product": "Product",
+    "fiesda": "FIESDA",
+    "ecomon": "ECOMON",
+    "login": "Login",
+    "bookDemo": "Book a Demo",
+    "contactUs": "Contact Us",
+    "useCase": "Use Case"
+  },
+  "useCases": {
+    "title": "Use Cases",
+    "subtitle": "Discover how our products are helping companies achieve their sustainability and ESG reporting goals.",
+    "readMore": "Read More",
+    "viewProduct": "View Product",
+    "fiesda": {
+      "title": "FIESDA ESRS Reporting Solution",
+      "shortDescription": "How Organisation A streamlined their ESRS-compliant ESG reporting process with FIESDA's AI-powered SaaS solution.",
+      "imageSrc": "fiesda_transparent.svg",
+      "imageAlt": "FIESDA Use Case Image",
+      "category": "ESG Reporting",
+      "challenge": "The Challenge",
+      "challengeText": "Organisation A had to prepare an ESG report in accordance with the European Sustainability Reporting Standards (ESRS) to comply with the Corporate Sustainability Reporting Directive (CSRD) of the EU. Organisation A, like many Organisations, faces challenges in effectively managing and reporting its ESG performance. The Organisation's ESG data was scattered across various departments, making it difficult to consolidate and analyze. Furthermore, Organisation A needs to engage in the complex, time-consuming task of understanding CSRD-ESRS compliance requirements to develop ESRS-compliant and setting up reporting processes and responsibilities.",
+      "solution": "The Solution",
+      "solutionText": "The Organisation decided to adopt the FIESDA SaaS software specifically designed for creating high-quality ESRS-compliant reports and to manage the reporting process seamlessly. The software simplified their ESG reporting process, ensuring accurate and timely data collection, AI-powered analysis, and presentation.",
+      "materialityAssessment": "Double Materiality Assessment",
+      "materialityAssessmentText": "As the first step towards developing its ESRS report, Organisation A had to engage in time-consuming and complex double materiality assessment to identify and assess its material ESG issues to report on, as well as to assess the impact of these on the financial position of the business. For this, the Organisation had to engage with its stakeholders: investors, suppliers, consumers, affected communities that use the same shared water basin, and NGOs. Organisation A simplified its double materiality assessment using FIEDA. Organisation A used the integrated scoring templates of actual and potential material ESG issues and impacts covered by the ESRS for large companies together with the supporting questionnaires to gain insight into its stakeholders' perspectives. The Organisation prioritized impacts, calculated impact scores and set its own thresholds to define material ESG impacts to report on.",
+      "frameworkSelection": "ESRS Framework Selection",
+      "frameworkSelectionText": "The Organisation selected the template ESRS reporting framework for large companies as the basis for its ESRS report. This included all reporting topics, issues and mandatory data points to disclose on. The Sustainability Department of Organisation A has edited the reporting topics, issues and data points based on the results of the double materiality assessment and their business context. The ESG team of Organisation A benefited from integrated user guidance on ESRS disclosures.",
+      "reportingProcess": "Managing the Reporting Process",
+      "reportingProcessText": "Organisation A used FIESDA's integrated management dashboard to track and manage the ESRS reporting process. The Sustainability Manager of Organisation A has defined employee responsibilities and assigned deadlines for the completion of reporting sections and disclosures on reporting issues. This enabled a seamless management of the data collection and reporting process.",
+      "reportWriting": "Report Writing",
+      "reportWritingText": "For the ESRS report writing, the integrated user guidance on ESRS reporting sections, issues and calculation methods of performance metrics helped the employees understand both the reporting requirements and the data needs.  The Organisation collected and stored all data containing files tied to the relevant reporting issue in FIESDA. After data collection, the Organisation compiled its report by creating disclosures for each data point.",
+      "aiFeatures": "AI-Powered Features",
+      "aiFeaturesText": "For report writing, Organisation A took advantage of AI-driven advanced data search from Organisation documents, text summarization and text generation capabilities. This way the Organisation intelligently compiled its ESRS report while maintaining a consistent tone and style throughout it. The integrated repository features helped Organisation A to track changes in the report, restore older versions of text in order to ensure accurate reporting. Next, the Organisation coded and digitally tagged its sustainability report in machine-readable, CSRD-compliant XBRL format.",
+      "reportGeneration": "Report Generation",
+      "reportGenerationText": "After finalizing the disclosures, FIESDA’s powerful Editor mode allowed the Organisation to include charts, graphs and images to its report. The Organisation exported the report in .docx format – which enabled it to apply their own style to the final report.",
+      "results": "Results",
+      "resultsText": "FIESDA enabled the Organisation to simplify and streamline the management of its ESG reporting processes by retaining complete control and oversight over the data collection, report writing, employee responsibilities and deadline management to create a high-quality CSRD-compliant ESRS report."
+    },
+    "ecomon": {
+      "title": "Ecomon Sustainability OKR Management",
+      "shortDescription": "How Organisation B uses ECOMON to track and reduce their environmental footprint.",
+      "imageSrc": "ecomon_transparent.svg",
+      "imageAlt": "ECOMON Use Case Image",
+      "category": "Sustainability Management",
+      "introduction": "Introduction",
+      "introductionText": "Organisation B was looking for innovative solutions to track and reduce the Organisation's environmental footprint in terms of energy use and its scope 1 GHG emissions. In addition, Organisation B also wanted to start to monitor other ESG factors: its water consumption, employee turnover rate and CEO to median employee pay ratio. Organisation B has two production sites in two different countries.",
+      "implementation": "Implementation Process",
+      "implementationText": "Organisation B started to integrate ECOMON into its environmental and sustainability management processes. Organisation B defined metrics for data collection on a granular level, and combined these into metric groups, then into KPIs. These were categorized for both business sites of the Organisation. Next, the Organisation set targets on the KPIs using the objectives and key results system (OKR), alongside supporting initiatives to be completed. These were connected to the sustainability objectives of the Organisation in line with its sustainability strategy.",
+      "keyMetrics": "Key Metrics and KPIs",
+      "keyMetricsText": "Organisation B set the following metrics, metric groups and KPIs to track its ESG performance on a monthly, quarterly and yearly basis:\n\n• Environmental KPIs including Total Energy Consumption (breakdown by source: natural gas, renewable sources, electricity), Total Water Consumption, and Scope 1 GHG Emissions (from stationary combustion sources, mobile combustion sources, process emissions, and fugitive emissions).\n\n• Social KPIs, such as Employee turnover rate.\n\n• Governance KPIs such as Pay ratio (CEO to median employee).",
+      "objectives": "Objectives and Key Results (OKR)",
+      "objectivesText": "Organisation B defined the following sustainability objectives and time-bound key results (targets) connected to the performance KPIs:\n\n1. Reduce energy use by 30% within the next 3 years\n2. Reduce scope 1 GHG emission by 20% within the next 3 years.\n\nIn addition, the Organisation Blso tied the initiative to install PV panels on both production sites to the scope 1 GHG emission reduction objective.\n\nFor the defined social and governance KPIs, Organisation B decided to not yet set OKRs, as it only aimed to monitor its performance on these aspects.",
+      "management": "Integrated Management Features",
+      "managementText": "With ECOMON's integrated management features, the Organisation's team assigned and tracked responsibilities for the achievement of objectives and the completion of initiatives by the defined deadlines. These were seamlessly tracked through the dashboard, and interactive performance analytics and reports.",
+      "automation": "Value updates on metrics & No-Code Workflow Automation",
+      "automationText": "Organisation B also benefited from ECOMON's No-Code Workflow Automation to streamline data management. Without coding expertise, they automated data collection from data files from Google Drive, Jira, Slack, and Asana, ensuring seamless integration. Data from the Organizations' files were automatically connected to relevant metrics and KPIs in ECOMON. The Organization manually verified and changed value updates manually in ECOMON with added comments. Furthermore, the integrated repository helped the Organisation keep track of changes made by employees and recover former versions in case of mistakes. Through the integrated workflow automation, ECOMON automatically initiated notifications for anomalies in energy consumption and emissions, regulatory updates, and upcoming ESG reporting deadlines. If a sustainability metric exceeded its target, AI triggered a corrective action workflow.",
+      "aiFeatures": "AI Features",
+      "aiFeaturesText": "Organisation B monitored its performance using ECOMON's interactive performance graphs and ORK reports. To assess their performance and to evaluate the effectiveness of their course of actions taken. The Organisation benefited from integrated predictive performance models on metrics and KPI performance. Furthermore, the organization employed the AI chatbot to ask questions and to obtain an insight into its performance. This approach ensured that the Organization stayed on track towards meeting its targets and objectives.",
+      "results": "Results",
+      "resultsText": "ECOMON enabled Organization A to manage its ESG -related metrics and KPI towards their targets and to ultimately achieve their set out sustainability objectives. Decision-making and the achievement of the Organisation's OKRs was supported by KPI performance and performance-gap analysis. The Organisation enjoyed interactive performance graphs and reports that were ready to integrate in their environmental and sustainability report. ECOMON enabled Organisation B to manage, track and manage its sustainability performance on metrics, KPIs and OKRs in one platform in a simple and efficient manner."
+    }
+  },
+  "products": {
+    "title": "Our Product",
+    "description": "We are committed to delivering genuine support for ecological business models for German enterprises.",
+    "label": "ECO",
+    "id": "ecomon",
+    "product": {
+      "title": "ECOMON",
+      "description": "ECOMON is a flexible, AI-powered objectives and key results (OKR) management platform built to implement sustainability strategies and track progress towards..."
+    },
+    "link": "Read More",
+    "icon": "query_stats"
+  },
+  "whyChooseUs": {
+    "title": "Why Choose ECOMON",
+    "button": "Read More",
+    "supportSeparator": "Building Trust",
+    "sections": [
+      {
+        "title": "Designed for Sustainability Success",
+        "content": "ECOMON isn't just another OKR tool, it is built specifically to help organizations plan, execute, and monitor sustainability strategies with precision. Every feature is tailored to make tracking environmental, social, and governance (ESG) objectives simple and effective."
+      },
+      {
+        "title": "AI-Enhanced Decision-Making",
+        "content": "Our platform uses AI to analyse performance data, highlight trends, and recommend adjustments, empowering you to act on insights quickly and confidently."
+      },
+      {
+        "title": "Clear, Measurable Progress",
+        "content": "With ECOMON, you can define meaningful objectives, set measurable key results tied to metrics and KPIs, and connect initiatives that drive results. This creates a transparent view of progress and impact across your organization."
+      },
+      {
+        "title": "Ease of Use, High Adoption",
+        "content": "A clean, modern interface and intuitive workflows make it easy for teams to adopt and stay engaged. No complicated onboarding, just a smooth start and consistent results."
+      },
+      {
+        "title": "Adaptable to Your Needs",
+        "content": "Whether you are launching your first sustainability program or scaling a mature ESG strategy, ECOMON grows with you. Its flexible structure supports different industries, reporting frameworks, and team structures."
+      },
+      {
+        "title": "Building Accountability and Engagement",
+        "content": "By aligning everyone around clear OKRs, ECOMON fosters collaboration, accountability, and a shared sense of purpose — ensuring sustainability goals become a collective effort rather than a siloed initiative."
+      },
+      {
+        "title": "Trusted, Responsible Technology",
+        "content": "We prioritize ethical AI practices, and responsible innovation to give you confidence that your data and decisions are protected."
+      }
+    ]
+  },
+  "fiesdaReporting": {
+    "header": "CSRD Compliance and ESRS Reporting in FIESDA",
+    "intro": "FIESDA ensures compliance with the Corporate Sustainability Reporting Directive (CSRD), the European Sustainability Reporting Standards (ESRS), and the Voluntary ESRS Standard for Micro-, Small-, and Medium-Sized Enterprises (ESRS VSME).",
+    "features": [
+      {
+        "title": "Double Materiality Assessment",
+        "content": [
+          "FIESDA provides dedicated sections with editable scoring templates for all three ESRS standards, covering actual and potential ESG issues and impacts, with the option to add stakeholder questionnaires for enriched analysis."
+        ]
+      },
+      {
+        "title": "Stakeholder Engagement",
+        "content": [
+          "Stakeholders can select and score relevant issues, provide descriptions, and complete questionnaires via a web-accessible form, with scores automatically calculated to prioritise ESG issues."
+        ],
+        "accent": true
+      },
+      {
+        "title": "Impact Scoring & Visualisation",
+        "content": [
+          "Users can calculate and manually adjust ESG and financial impact scores, which are plotted in graphs to understand your material impacts, risks and opportunities to report on."
+        ]
+      },
+      {
+        "title": "Customisable Reporting",
+        "content": [
+          "Reporting framework templates can be edited, expanded, or combined to fit any reporting style, with disclosures available in narrative, numerical, table, or list formats."
+        ],
+        "accent": true
+      },
+      {
+        "title": "Flexible ESRS Reporting Frameworks",
+        "content": [
+          "Editable templates break down mandatory disclosure requirements into data points for each ESRS section and topical standard, supported by integrated guidance for disclosures, topical standards, and performance metrics."
+        ]
+      },
+      {
+        "title": "Export Options",
+        "content": [
+          "Reports can be coded, tagged, and exported in machine-readable XBRL format for CSRD compliance, or in HTML and DOCX formats for manual tagging in third-party software."
+        ]
+      }
+    ]
+  },
+  "contactForm": {
+    "title": "Book a Demo",
+    "nameLabel": "Enter name",
+    "nameInputLabel": "Your Name",
+    "nameRequired": "Name is required",
+    "emailLabel": "Enter email address",
+    "emailInputLabel": "Email Address",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Enter a valid email",
+    "companyLabel": "Enter Organisation name",
+    "companyInputLabel": "Organisation Name",
+    "companyRequired": "Organisation name is required",
+    "industryLabel": "Enter industry",
+    "industryInputLabel": "Industry",
+    "industryRequired": "Industry is required",
+    "messageLabel": "Type your message",
+    "messageInputLabel": "Message",
+    "messageRequired": "Message is required",
+    "submitButtonLabel": "Send your message"
+  },
+  "blogPage": {
+    "title": "Sustainability Insights",
+    "backButton": "Back to Blog",
+    "loadingArticle": "Loading Article",
+    "loadingPosts": "Loading more posts...",
+    "share": "Share this article",
+    "related": "Related Articles",
+    "sectionTitle": "ESG and Sustainability Matters",
+    "sectionDescription": "Discover insights and resources",
+    "readMore": "Read More",
+    "relatedTopics": "Related Topics",
+    "filterByTitle": "Search by Title",
+    "loadMore": "Load More",
+    "readingTime": "min read",
+    "viewAll": "View All",
+    "filterByCategory": "Filter by Category",
+    "filterByMonth": "Filter by Month",
+    "posts": [
+      {
+        "title": "The Future of Renewable Energy",
+        "category": "Environmental",
+        "categoryLink": "/category/environmental",
+        "link": "/blog/future-of-renewable-energy",
+        "description": "Exploring the advancements and future prospects of renewable energy sources and their impact on global sustainability.",
+        "content": "The future of renewable energy is bright. With advancements in solar, wind, and hydroelectric technologies, we are moving closer to a sustainable future. Governments and corporations are investing heavily in renewable energy projects to reduce carbon emissions and combat climate change. This blog post delves into the latest trends and innovations in the renewable energy sector."
+      },
+      {
+        "title": "Corporate Social Responsibility in 2025",
+        "category": "Social",
+        "categoryLink": "/category/social",
+        "link": "/blog/csr-2025",
+        "description": "How companies are integrating social responsibility into their business models to drive positive community impact.",
+        "content": "Corporate Social Responsibility (CSR) is no longer optional; it's a necessity. In 2025, companies are expected to go beyond profit-making and contribute to societal well-being. This blog post discusses the latest CSR trends, including ethical sourcing, community engagement, and employee welfare programs."
+      },
+      {
+        "title": "Governance and Ethical Leadership",
+        "category": "Governance",
+        "categoryLink": "/category/governance",
+        "link": "/blog/governance-ethical-leadership",
+        "description": "The importance of ethical leadership and governance in building sustainable and trustworthy organizations.",
+        "content": "Ethical leadership is the cornerstone of good governance. Organizations with strong ethical frameworks are better equipped to handle challenges and build trust with stakeholders. This post explores the principles of ethical leadership and how they contribute to long-term organizational success."
+      },
+      {
+        "title": "The Rise of Green Buildings",
+        "category": "Environmental",
+        "categoryLink": "/category/environmental",
+        "link": "/blog/green-buildings",
+        "description": "How green buildings are shaping the future of urban development and reducing environmental footprints.",
+        "content": "Green buildings are revolutionizing urban development. By incorporating energy-efficient designs, sustainable materials, and smart technologies, these buildings significantly reduce environmental impact. This blog post highlights the benefits of green buildings and showcases innovative projects from around the world."
+      },
+      {
+        "title": "Diversity and Inclusion in the Workplace",
+        "category": "Social",
+        "categoryLink": "/category/social",
+        "link": "/blog/diversity-inclusion",
+        "description": "The role of diversity and inclusion in fostering innovation and creating equitable workplaces.",
+        "content": "Diversity and inclusion are critical for fostering innovation and creating equitable workplaces. Companies that prioritize diversity benefit from a wider range of perspectives and ideas. This post discusses strategies for promoting diversity and inclusion, as well as the positive impact on organizational culture and performance."
+      },
+      {
+        "title": "The Impact of AI on Sustainability",
+        "category": "Environmental",
+        "categoryLink": "/category/technology",
+        "link": "/blog/ai-sustainability",
+        "description": "How artificial intelligence is driving sustainability initiatives across industries.",
+        "content": "Artificial intelligence (AI) is transforming the way we approach sustainability. From optimizing energy consumption to predicting environmental trends, AI is playing a crucial role in driving sustainable practices. This post explores the impact of AI on sustainability and highlights real-world applications."
+      },
+      {
+        "title": "The Role of Blockchain in Governance",
+        "category": "Governance",
+        "categoryLink": "/category/technology",
+        "link": "/blog/blockchain-governance",
+        "description": "Exploring the potential of blockchain technology in improving transparency and governance.",
+        "content": "Blockchain technology is revolutionizing governance by enhancing transparency and accountability. From secure voting systems to tamper-proof records, blockchain is reshaping how organizations operate. This post delves into the potential of blockchain in governance and its future implications."
+      },
+      {
+        "title": "Sustainable Fashion: A New Trend",
+        "category": "Social",
+        "categoryLink": "/category/social",
+        "link": "/blog/sustainable-fashion",
+        "description": "How the fashion industry is embracing sustainability to reduce its environmental impact.",
+        "content": "Sustainable fashion is gaining traction as consumers demand eco-friendly and ethical clothing options. From organic materials to fair trade practices, the fashion industry is undergoing a transformation. This post explores the rise of sustainable fashion and its impact on the environment."
+      }
+    ]
+  },
+  "faqFiesda": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "What is FIESDA?",
+        "answer": "FIESDA is an advanced AI-driven ESG reporting software that helps companies streamline and enhance their Environmental, Social, and Governance (ESG) reporting processes. It centralises data management, provides tools for stakeholder engagement, facilitates double materiality assessments, and assists in report writing. Its flexibility allows to create both ESRS compliant-, and custom ESG reports."
+      },
+      {
+        "question": "How does FIESDA help with ESG reporting?",
+        "answer": "FIESDA simplifies ESG reporting by centralising all related data on a single platform. It offers organisational tools that enable companies to conduct double materiality assessments, prioritise material issues, calculate impact scores, and engage stakeholders effectively. In addition, FIESDA's AI capabilities assist in report writing, ensuring a consistent and high-quality ESG report."
+      },
+      {
+        "question": "What is a double materiality assessment for ESG reporting?",
+        "answer": "A double materiality assessment is a comprehensive process that requires companies to evaluate sustainability matters from both <strong>inside-out</strong> and <strong>outside-in</strong> perspectives, ensuring a holistic understanding of ESG impacts and financial implications.<ul><li><strong>Inside-out perspective</strong>: Examines how the company's operations and activities materially impact the environment and society, including both positive and negative effects.</li><li><strong>Outside-in perspective</strong>: Assesses how material ESG factors, risks, and opportunities influence the company's financial performance, including impacts on revenues, capital expenditures, operating expenses, and overall business resilience.</li></ul>This approach mandates that companies go beyond assessing their environmental, social, and governance (ESG) impacts and risks. They must also analyse how sustainability-related issues translate into financial risks and opportunities, shaping their long-term strategy and decision-making. The assessment involves:<ul><li>Identifying relevant sustainability matters based on regulatory requirements, stakeholder expectations, and industry standards.</li><li>Evaluating the materiality of these matters by assessing their significance from both impact and financial perspectives.</li><li>Determining the associated risks, opportunities, and strategic implications for the business.</li></ul>By integrating both dimensions of materiality, companies ensure that their ESG reporting is both <strong>impact-driven</strong> and <strong>financially relevant</strong>. This dual-focus approach promotes <strong>greater transparency, accountability, and resilience</strong>, enabling businesses to align sustainability with long-term value creation."
+      },
+      {
+        "question": "How does FIESDA assist with double materiality assessment?",
+        "answer": "FIESDA enables comprehensive reporting on both your company's <strong>impacts on society and the environment</strong> and the <strong>financial implications</strong> of these issues on your business, ensuring full compliance with the <strong>ESRS double materiality principle</strong>. The assessment identifies and evaluates material ESG issues that affect both the company and its stakeholders, including supply chain partners, investors, consumers, and affected communities.FIESDA streamlines this process by offering <strong>integrated, flexible scoring templates</strong> for assessing actual and potential negative ESG issues and impacts covered by the ESRS standards. It includes a <strong>dedicated section</strong> where stakeholders can describe impacts and an optional <strong>stakeholder questionnaire</strong> to gain deeper insights into their perspectives. By automating the analysis of stakeholder input, FIESDA helps prioritise material ESG issues efficiently.FIESDA also provides a <strong>dedicated space</strong> for calculating <strong>ESG and financial impact scores</strong>, allowing companies to assess and determine which material impacts to report on, ensuring a structured and data-driven approach to ESG disclosure."
+      },
+      {
+        "question": "Can FIESDA handle stakeholder engagement to identify and assess material ESG issues?",
+        "answer": "Yes, FIESDA includes robust tools for stakeholder engagement. Companies can use it to interact with any stakeholders such as investors, suppliers, consumers, affected communities and NGOs. Companies can send out materiality assessments to be filled out by stakeholders, containing scoring lists of ESG issues and impacts, a dedicated section to describe the impact each ESG of these, alongside optional questionnaires. The software facilitates the collection of stakeholder input, automatically analyses it, and integrates it into the materiality assessment process."
+      },
+      {
+        "question": "How does FIESDA help to evaluate and prioritise material ESG issues and impacts to report on?",
+        "answer": "FIESDA features an <strong>integrated Materiality Assessment Analytics</strong> section designed to evaluate stakeholder input and support companies in prioritising ESG issues and impacts effectively.The system <strong>automatically calculates</strong> the frequency of selection of each issue and the average scores provided by stakeholder, offering a data-driven approach to prioritisation.FIESDA offers <strong>flexibility</strong> by allowing companies to prioritise issues based on:<ul><li>The <strong>scoring results</strong>, which reflect stakeholder input.</li><li>The <strong>descriptions of ESG issues and impacts</strong> provided by stakeholders.</li><li>An <strong>optional questionnaire</strong>, enabling deeper insights into stakeholder perspectives.</li></ul>The software also includes <strong>dedicated sections</strong> for calculating both <strong>ESG impact scores</strong> and <strong>financial impact scores</strong> of prioritised issues, in line with the <strong>ESRS-aligned double materiality concept</strong>. Companies can manually adjust impact scores if they prefer to use alternative methods, custom weights, scales, or the optional \"Probability\" criterion for financial impact score calculations. Based on the ESG impact and financial impact scores, FIESDA <strong>automatically plots these issues on adjustable graphs</strong>, enabling companies to visualise and refine their materiality assessment."
+      },
+      {
+        "question": "What reporting frameworks does FIESDA support?",
+        "answer": "FIESDA can be adapted to report using any reporting standard or framework. FIESDA supports the European Sustainability Reporting Standards (ESRS). It provides customisable templates that companies can adapt based on their specific needs and the outcomes of their double materiality assessments."
+      },
+      {
+        "question": "What are the European Sustainability Reporting Standards (ESRS)?",
+        "answer": "The European Sustainability Reporting Standards (ESRS) under the Corporate Sustainability Reporting Directive (CSRD) provide uniform guidelines for ESG reporting across the EU. The ESRS are tailored for different types of companies: one for large companies with extensive reporting requirements, ESRS LSME for listed micro-, small-, and medium-sized enterprises (SMEs) with a balanced approach, and ESRS VSME for SMEs outside the scope of CSRD with proportional reporting obligations. Companies in scope of the CSRD must conduct a double materiality assessment, considering both the impact of sustainability issues on the company and the company's impact on the environment and society, and report on material ESG issues in accordance with the disclosure requirements specified by the ESRS standards."
+      },
+      {
+        "question": "Do the CSRD and ESRS integrate disclosures form other ESG legislations from the European Union that businesses are required to comply with?",
+        "answer": "Yes, the Corporate Sustainability Reporting Directive (CSRD) and the European Sustainability Reporting Standards (ESRS) are designed to integrate and align disclosures from various other ESG legislations within the European Union, ensuring a cohesive and comprehensive reporting framework. This integration is part of the broader EU Green Deal objectives, aiming to improve transparency and consistency in sustainability reporting. Specifically, the CSRD and ESRS encompass requirements and align with the EU Taxonomy Regulation, the Sustainable Finance Disclosure Regulation (SFDR), and the upcoming Corporate Sustainability Due Diligence Directive (CSDDD). This alignment facilitates businesses in meeting multiple regulatory requirements efficiently, promoting sustainable finance and responsible business conduct across the EU."
+      },
+      {
+        "question": "How does FIESDA ensure data security?",
+        "answer": "FIESDA serves as a <strong>secure, centralised repository</strong> for all ESG-related documents and data, ensuring seamless access, organisation, and regulatory compliance with a range of global regulations including GDPR. By consolidating sustainability reports, compliance records, and other ESG data in a single platform, FIESDA enhances <strong>data accuracy, traceability, and accessibility</strong> across an organisation.Key security features:<ul><li><strong>Unified ESG Data Management</strong> -- All ESG-related information is stored in an easily retrievable format, eliminating data silos across departments.</li><li><strong>Version Control & Historical Tracking</strong> -- Maintains previous versions of ESG documents for audits and ensures an immutable record of compliance actions.</li><li><strong>End-to-End Encryption</strong> -- All data is encrypted at rest and in transit, ensuring confidentiality and protection against unauthorised access.</li><li><strong>Role-Based Access Controls (RBAC)</strong> -- Only authorised users can access sensitive ESG data based on predefined roles and permissions.</li><li><strong>Audit Logs & Monitoring</strong> -- Tracks all data interactions and modifications, ensuring transparency and accountability.</li><li><strong>EU GDPR Compliance</strong> -- FIESDA adheres to the EU GDPR principles, offering data subject rights, consent management, and the ability to delete or export personal data.</li></ul>"
+      },
+      {
+        "question": "What type of companies can benefit from using FIESDA?",
+        "answer": "All companies, regardless of industry as well as public-interest entities, can benefit from using FIESDA for ESG reporting. It is particularly valuable for large companies and public-interest entities required to comply with the CSRD and ESRS reporting standards, as well as for other enterprises developing ESG reports in accordance with voluntary ESRS VSME standards. Beyond its CSRD-ESRS and ESRS VSME compliance support, FIESDA's flexibility to generate custom ESG reports makes it an ideal tool for meeting the ESG reporting needs of any business."
+      }
+    ]
+  },
+  "faqEcomon": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "What is ECOMON?",
+        "answer": "ECOMON is a comprehensive AI-powered software solution designed to assist companies to track and manage their environmental performance using the Objectives and Key Results (OKRs) system. Its flexibility allows to track and manage performance on social and governance metrics and KPIs too. By leveraging the OKR system, companies can effectively track and manage environmental and sustainability performance metrics to achieve defined objectives and targets. By integrating OKR management into a cohesive dashboard, ECOMON helps organisations streamline their sustainability efforts and track progress towards their objectives."
+      },
+      {
+        "question": "How does the OKR system of ECOMON work?",
+        "answer": "OKRs are <strong>flexible</strong> and can be set up and tailored for any number of business sites, any timeframe, and combined into consolidated business level OKRs. The OKR system allows for a <strong>high level of granularity for data collection</strong>. It allows to <strong>combine</strong> multiple <strong>metrics</strong> into <strong>metric groups and KPIs</strong>, for example, in the case of breakdown of energy consumption by source. Companies can <strong>define targets – specific key results to be achieved</strong> in relation to the performance KPIs. These can be tied to an overarching objective <strong>aligned with the sustainability goals</strong> of the company. In addition, <strong>supporting initiatives</strong> to be completed can be also tied to the objectives. The software tracks both KPI metric & KPI performance and progress towards achieving the defined targets and the objectives."
+      },
+      {
+        "question": "Can ECOMON track the sustainability performance and sustainability objectives of multiple business sites?",
+        "answer": "Yes, ECOMON is designed to track environmental, social, and governance (ESG) performance metrics and progress toward defined sustainability objectives across multiple business sites. Its <strong>flexibility</strong> allows organisations to monitor and manage sustainability performance across various locations simultaneously, ensuring seamless tracking at both <strong>site-specific and corporate levels</strong>. This feature is particularly beneficial for medium-sized and large organisations with operations in different locations, enabling comprehensive analysis, performance comparisons, and more efficient ESG management across the entire business."
+      },
+      {
+        "question": "What customisation options are available in ECOMON?",
+        "answer": "ECOMON is highly flexible. It offers <strong>extensive customisation options</strong>, allowing companies to tailor the platform to their specific needs. Users can customise metrics, KPIs, and OKRs to align with their unique sustainability goals and business context. Metrics can be grouped into metric groups, and metric groups into KPIs, creating a structured approach to performance tracking. Companies can connect OKRs to KPIs with or without supporting initiatives and assign responsibilities and deadlines for their completion. Metrics, KPIs, and OKRs can be set for any number of business sites and time frames and further categorised using optional classifications to streamline management. This <strong>flexibility</strong> ensures that ECOMON can adapt to any kind of organisational structure, context, and performance tracking & management needs."
+      },
+      {
+        "question": "Is the OKR system of ECOMON customisable to specific organisational needs?",
+        "answer": "Yes, the OKRs are <strong>highly customisable</strong>. Users can tailor their <strong>objectives, key results</strong> and the connected <strong>KPIs</strong> to align with their specific <strong>environmental, social, and governance (ESG) goals</strong>, ensuring alignment with the company's sustainability strategy. Additionally, ECOMON's flexibility allows OKRs to be categorised and adapted to <strong>any organisational structure and business context</strong>, ensuring a tailored approach to performance tracking and management."
+      },
+      {
+        "question": "What kind of environmental performance metrics and objectives can be tracked with ECOMON?",
+        "answer": "ECOMON enables tracking of performance across <strong>any kind of environmental metrics and KPIs, aligned with any defined objective and/or target</strong>. These may include Scope 1 GHG emissions, non-recyclable waste generation, energy consumption, water usage, or any other relevant environmental metric. <strong>Each metric can be linked to key results and quantitative targets</strong>, such as reducing GHG emissions by 30% by 2025, cutting non-recyclable waste by 40% within two years, and enhancing energy efficiency by 20% by 2024. The overarching environmental sustainability objectives may include lowering GHG emissions, minimising waste, and improving energy efficiency. To support these goals, companies can tie initiatives to OKRs, such as renewable energy projects, waste reduction programs, and energy audits."
+      },
+      {
+        "question": "What kind of social metrics and objectives can be tracked with ECOMON?",
+        "answer": "ECOMON enables tracking of performance across <strong>any kind of social metrics and KPIs, aligned with any defined objective and/or target</strong>. These may include employee diversity rates, community engagement activities, compliance with labor standards, employee health indicators, or any other relevant social metric. Each metric can be linked to <strong>key results (quantitative targets</strong>, such as increasing diversity representation by 20% by 2025, enhancing community engagement by 30% within the next year, and ensuring 100% compliance with labor standards by the end of 2024. The overarching social sustainability objectives may include enhancing employee diversity and inclusion, improving community engagement, and promoting fair labor practices. To support these goals, companies can <strong>tie initiatives to OKRs</strong>, such as diversity training programs, community outreach events, and health and wellness programs."
+      },
+      {
+        "question": "What kind of governance metrics and objectives can be tracked with ECOMON?",
+        "answer": "ECOMON enables tracking of performance across <strong>any kind of governance metrics and KPIs, aligned with any defined objective and/or target</strong>. These may include board diversity ratios, executive pay ratios, regulatory compliance rates, ethical breaches reported, transparency scores, or any other relevant governance metric. Each metric can be linked to key results and quantitative targets, such as achieving a 40% board diversity ratio by 2026, maintaining executive pay ratios within set limits by the end of 2025, and ensuring 100% regulatory compliance by the next quarter. The overarching governance sustainability objectives may include improving board diversity, ensuring fair executive compensation, and maintaining compliance with regulations. To support these goals, companies can <strong>tie initiatives to OKRs</strong>, such as governance training for board members, establishing executive compensation guidelines, and implementing compliance monitoring systems."
+      },
+      {
+        "question": "How does ECOMON support the management of responsibilities and deadlines for sustainability-related OKRs?",
+        "answer": "ECOMON enhances OKR management with an <strong>integrated dashboard that enables companies to set, track, and manage their sustainability objectives, key results, and supporting initiatives in real time</strong>. The platform allows organisations to assign responsibilities to specific employees or teams, ensuring accountability for progress reviews, initiative completion, and target achievement. With built-in deadline management and real-time progress tracking, companies can continuously monitor their advancement toward goals, make data-driven adjustments, and stay on course to meet their sustainability targets and objectives."
+      },
+      {
+        "question": "Can ECOMON assign responsibilities for the achievement of OKRs?",
+        "answer": "ECOMON enhances OKR management by providing <strong>integrated features for companies to set, track, and manage employee responsibilities and deadlines</strong> for the achievement of their sustainability objectives and key results (targets) and for the completion of  supporting initiatives. These features help companies manage their workforce effectively and ensure that all team members’ duties and company resources are within the overall sustainability targets and goals."
+      },
+      {
+        "question": "Can ECOMON integrate data from various sources for OKR management?",
+        "answer": "Yes, ECOMON is highly <strong>versatile</strong> and <strong>supports data integration from multiple sources</strong>, including internal documents and databases, as well as manual data entry for collection and storage. Furthermore, <strong>its integrated no-code workflow automation system</strong> enables seamless integration with various enterprise tools, streamlining data collection for metrics from company databases and documents, all without requiring programming expertise. By providing the flexibility to collect and consolidate data from diverse sources, ECOMON ensures that companies have a comprehensive and up-to-date view of their data to update their sustainability performance. This integration capability allows for more accurate and holistic analysis, facilitating better ESG performance management."
+      },
+      {
+        "question": "How are performance updates on metrics and KPIs implemented in ECOMON?",
+        "answer": "ECOMON enables <strong>granular data collection</strong> for metrics and KPIs, allowing users to break down KPIs such as energy use into metric groups or single metrics to track different energy sources. <strong>Data can be collected from multiple sources</strong>, including internal documents and databases, using <strong>AI-driven data extraction, or manual updates</strong> on metrics with the option to describe the added performance values. The <strong>integrated no-code workflow automation can streamline data integration</strong> into metrics from company databases and documents, ensuring accurate and up-to-date metric & KPI tracking. Extracted data can be verified, edited, and previous performance updates can be recovered and restored using the repository feature, providing a reliable and flexible ESG performance management system."
+      },
+      {
+        "question": "What is the benefit of AI-driven data extraction in ECOMON?",
+        "answer": "The <strong>integrated AI features</strong> of ECOMON can <strong>extract data</strong> from uploaded internal documents and unstructured data that can be used to update metrics and KPI performance. This feature offers several benefits, including increased accuracy and efficiency. The extracted data can be manually verified and edited by the users."
+      },
+      {
+        "question": "How secure is the data within the software?",
+        "answer": "ECOMON ensures data privacy, integrity, and compliance with global regulations, including GDPR (General Data Protection Regulation) by employing the following key security features:<br><strong>End-to-End Encryption</strong> – All data is encrypted at rest and in transit, ensuring confidentiality and protection against unauthorised access.<br><strong>Role-Based Access Controls (RBAC)</strong> – Only authorised users can access sensitive ESG data based on predefined roles and permissions.<br><strong>Audit Logs & Monitoring</strong> – Tracks all data interactions and modifications, ensuring transparency and accountability.<br><strong>EU GDPR Compliance</strong> – ECOMON adheres to the EU GDPR principles, offering data subject rights, consent management, and the ability to delete or export personal data.<br><br>With these security measures, ECOMON ensures that organisations can safely manage ESG data while complying with regulatory requirements."
+      },
+      {
+        "question": "How do the AI-features of ECOMON aid in tracking and managing KPI performance towards achieving the OKRs?",
+        "answer": "ECOMON's AI-powered features optimise performance management by <strong>analysing complex datasets</strong> to update performance on metrics, <strong>detecting trends, forecasting future performance based on historical patterns, and conducting distance-to-target assessments</strong>. By providing <strong>deep analytical insights</strong>, the platform enables data-driven decisions to effectively track progress and refine sustainability strategies."
+      },
+      {
+        "question": "What kind of performance reporting and visualisation tools are available in ECOMON?",
+        "answer": "The software offers a comprehensive suite of performance reporting and visualisation tools, including a <strong>performance tracking dashboard, interactive charts and graphs for metrics and KPIs, as well as tables for monitoring progress on OKRs and supporting initiatives</strong>, and <strong>detailed performance reports</strong>. These features provide a <strong>clear, intuitive, and easily manageable</strong> overview of organizational performance and OKRs."
+      },
+      {
+        "question": "Can ECOMON generate ESG reports?",
+        "answer": "<strong>No</strong>, ECOMON software <strong>cannot</strong> generate detailed reports for ESG initiatives. However, our FIESDA software is designed for flexible ESG reporting to help organizations communicate their performance and progress to stakeholders, investors, and regulatory bodies."
+      },
+      {
+        "question": "Can ECOMON help with benchmarking against industry standards?",
+        "answer": "Yes, ECOMON <strong>allows</strong> companies to assess their performance against industry standards and best practices by setting goals and targets related to performance KPIs. This helps organizations understand their relative position in the market and identify areas for improvement based on industry benchmarks."
+      },
+      {
+        "question": "Can ECOMON integrate with other platforms?",
+        "answer": "Yes, ECOMON supports integration with various third-party platforms via its no-code workflow automation solution and provides:<br>Seamless data exchange between ECOMON and collaboration tools such as Google Drive, Jira, Slack, Asana to boost workflow efficiency.<br>A variety of connectors for CRMs like Salesforce, Zoho, and HubSpot.<br>API access for custom integrations."
+      },
+      {
+        "question": "What type of companies and industries can benefit from using ECOMON OKR software?",
+        "answer": "All companies, regardless of industry or size, including public-interest entities, can benefit from using ECOMON to track, manage, and enhance their sustainability performance. ECOMON is designed to support businesses of all sizes—large, medium, small, and micro-enterprises—by providing valuable insights and tools to drive meaningful progress in sustainability."
+      },
+      {
+        "question": "What kind of support and training is available for new users?",
+        "answer": "ECOMON comes with detailed <strong>user guidance</strong> on the features and functionalities of the software, while our team offers dedicated <strong>customer support</strong> to help users get the most out of the software."
+      }
+    ]
+  },
+  "useCaseLink": {
+    "title": "See It In Action",
+    "description": "Discover how companies are using our solution to achieve their goals",
+    "buttonText": "View Use Case"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "form": {
+      "title": "Send Us a Message",
+      "name": "Your Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message",
+      "required": "This field is required",
+      "emailInvalid": "Please enter a valid email"
+    },
+    "info": {
+      "title": "Contact Information",
+      "description": "We'd love to hear from you!",
+      "tailoredDescription": "Need a tailored plan? Contact us for a custom quote. Try ECOMON or FIESDA risk-free for 2 weeks.",
+      "tailoredCheckBox": "I'm interested in a tailored solution",
+      "company": "Ecomon GMBH",
+      "address": "",
+      "city": "Germany",
+      "phone": "Phone",
+      "phoneNumber": "+TODO",
+      "email": "Email",
+      "hours": "Working Hours",
+      "weekdays": "Monday - Friday",
+      "hoursRange": "9:00 AM - 5:00 PM"
+    }
+  },
+  "footer": {
+    "imprint": "Imprint",
+    "privacyPolicy": "Privacy Policy",
+    "copyright": "EcomonGMBH © 2023 All Rights Reserved.",
+    "contactUs": "Contact Us"
+  },
+  "newsletter": {
+    "title": "Subscribe for the latest ESG & Sustainability insights and updates",
+    "emailPlaceholder": "Your email address",
+    "subscribe": "Subscribe",
+    "invalidEmail": "Please enter a valid email",
+    "consent": "I agree to receive ESG updates and accept the privacy policy",
+    "consentRequired": "Please agree to the terms to subscribe.",
+    "privacyPolicy": "privacy policy",
+    "successMessage": "Thank you for subscribing to our newsletter!",
+    "errorMessage": "Subscription failed. Please try again."
+  },
+  "imprint": {
+    "title": "IMPRINT"
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "typesOfDataCollectedTitle": "Types of data collected",
+    "typesOfDataCollectedDescription": [
+      "The types of personal data that this website collects itself or through third parties include: Cookies, Usage Data, Email Address, First Name, Last Name, Occupation and Company Name.",
+      "Full details of each type of personal information collected can be found in the relevant sections of this Privacy Policy or in specific explanatory text displayed prior to data collection.",
+      "Personal data may be provided voluntarily by the user or, in the case of usage data, may be collected automatically when using this website.",
+      "Unless otherwise indicated, all data requested by this website are mandatory, and failure to provide them may result in this website being unable to provide its services. In cases where this website expressly indicates that certain data are not mandatory, users are free not to provide such data without this affecting the availability or functioning of the service.",
+      "Users who are not sure which personal data is mandatory are welcome to contact the owner.",
+      "Users are responsible for all third party personal data obtained, published or disclosed through this website and confirm that they have the third party's consent to disclose the data to the owner."
+    ],
+    "typeAndPlaceOfProcessingTitle": "Type and place of processing of the data",
+    "processingMethodsTitle": "Processing methods",
+    "processingMethodsDescription": [
+      "The Owner shall take appropriate security measures to prevent unauthorized access, disclosure, alteration or unauthorized destruction of the Data.",
+      "The data processing will be carried out using computers and/or IT-based instruments, following organizational procedures and modalities closely related to the purposes indicated. In addition to the Owner, in some cases the data may also be accessible to certain responsible parties involved in the operation of this website (administration, sales, marketing, legal department, system administration) or external parties (such as third party technical service providers, postal service providers, hosting providers, IT companies, communication agencies) that may be contracted by the Owner as data processors. The updated list of these parties may be requested from the Owner at any time."
+    ],
+    "legalBasisOfProcessingTitle": "Legal basis of processing",
+    "legalBasisOfProcessingDescription": [
+      "The Owner may process Users' personal data if any of the following apply:"
+    ],
+    "legalBasisOfProcessingItems": [
+      "Users have given their consent for one or more specific purposes. Note: Under some legislation, the owner may be permitted to process personal data until the user objects to such processing ('opt-out') without relying on consent or any other of the following legal bases. However, this does not apply if the processing of personal data falls under European data protection law;",
+      "The provision of the data is necessary for the performance of a contract with the user and/or for pre-contractual obligations;",
+      "The processing is necessary for compliance with a legal obligation to which the owner is subject;",
+      "The processing is related to a task carried out in the public interest or in the exercise of official authority vested in the controller;",
+      "The processing is necessary to protect the legitimate interests of the owner or a third party."
+    ],
+    "locationTitle": "Location",
+    "locationDescription": [
+      "The data will be processed at the Owner's operational offices and at other locations where the parties involved in the processing are located. Depending on the location of the User, the data transfers may involve the transfer of the User's data to a country other than its own. To learn more about the location of the processing of such transferred data, Users may refer to the Personal Data Processing Details section. Users also have the right to learn about the legal basis of the data transfer to a country outside the European Union or to an international organization governed by international law or established by two or more countries, such as the United Nations, as well as the security measures taken by the Owner to protect their data. If such a transfer takes place, users can learn more about it by reading the relevant sections of this document or by contacting the Owner using the information provided in the 'Contact Us' section."
+    ],
+    "dwellTimeTitle": "Dwell time",
+    "dwellTimeDescription": [
+      "Personal data is processed and stored for as long as required by the purpose for which it was collected.",
+      "Therefore:"
+    ],
+    "dwellTimeItems": [
+      "Personal data collected in connection with the performance of a contract between the Owner and the User shall be stored until the complete performance of such contract.",
+      "Personal data collected to protect the legitimate interests of the Owner will be kept for as long as necessary to fulfill these purposes. Users can find specific information about the legitimate interests pursued by the Owner in the relevant sections of this document or by contacting the Owner."
+    ],
+    "purposesOfProcessingTitle": "The purposes of processing",
+    "purposesOfProcessingDescription": [
+      "The data concerning the user is collected in order for the owner to provide its services, as well as for the following purposes: analytics and contacting the user.",
+      "Users can find more detailed information about these processing purposes and about the personal data used for each purpose in the relevant sections of this document."
+    ],
+    "detailedInformationTitle": "Detailed information about the processing of personal data",
+    "detailedInformationDescription": [
+      "Personal data is collected for the following purposes and using the following services:"
+    ],
+    "analyticsTitle": "Analytics",
+    "analyticsDescription": [
+      "The services included in this section allow the Owner to monitor and analyze web traffic and may be used to track user behavior.",
+      "Google Analytics (Google Inc.)",
+      "Google Analytics is a web analytics service provided by Google, Inc ('Google'). Google uses the collected data to track and study the use of this website, to create reports about the activities and to share them with other Google services. Google may use the collected data to contextualize and personalize the ads of its own advertising network.",
+      "Personal data collected: Cookies and usage data.",
+      "Place of processing: Germany"
+    ],
+    "contactingUserTitle": "Contacting the user",
+    "contactingUserDescription": [
+      "Contact form",
+      "By filling out the contact form with his/her data, the user authorizes this website to use this data to respond to requests for information, estimates or other requests, as indicated in the header of the form.",
+      "Personal data collected: Email address, first and last name."
+    ],
+    "rightsOfUsersTitle": "The rights of users",
+    "rightsOfUsersItems": [
+      "To withdraw their consent at any time. Users have the right to withdraw their consent if they have previously given their consent to the processing of their personal data.",
+      "Objection to the processing of their data. Users have the right to object to the processing of their data if the processing is based on a legal basis other than consent. For more details, see the relevant section below.",
+      "Access to their data. Users have the right to know whether data is processed by the owner, to be informed about certain aspects of the processing and to receive a copy of the data processed.",
+      "Request verification and rectification. Users have the right to verify the accuracy of their data and request its update or rectification.",
+      "Restrict the processing of their data. Users have the right to restrict the processing of their data under certain circumstances. In this case, the Owner will not process their data for any purpose other than storage.",
+      "Have their personal data deleted or otherwise removed. Users have the right to request that the owner delete their data under certain circumstances.",
+      "To receive their data and have it transferred to another controller. Users have the right to receive their data in a structured, commonly used and machine-readable format and to have it transferred, if technically possible, without hindrance to another controller. This provision applies provided that the data is processed by automated means and the processing is based on the user's consent, on a contract to which the user is party, or on pre-contractual obligations.",
+      "Filing a complaint. Users have the right to file a complaint with the data protection authority responsible for them."
+    ],
+    "detailsAboutRightToObjectTitle": "Details about the right to object to processing",
+    "detailsAboutRightToObjectDescription": [
+      "Where personal data are processed in the public interest, in the exercise of official authority vested in the Controller or for the purposes of safeguarding the Controller's legitimate interests, Users may object to such processing by providing a ground relating to their particular situation to justify the objection.",
+      "However, users must know that in case their personal data is processed for direct marketing purposes, they may object to such processing at any time without giving reasons. In order to know whether the Owner processes personal data for direct marketing purposes, Users may read the relevant sections of this document."
+    ],
+    "howToExerciseRightsTitle": "How to exercise these rights",
+    "howToExerciseRightsDescription": [
+      "All requests to exercise the user rights can be addressed to the owner through the contact details provided in this document. These requests can be exercised free of charge and will be processed by the owner as soon as possible and always within one month."
+    ],
+    "additionalInformationTitle": "Additional information on data collection and processing",
+    "additionalInformationDescription": [
+      "Legal steps",
+      "The User's personal data may be used by the Owner for legal purposes in court or in the stages leading to possible legal actions resulting from misuse of this website or related services. The User declares that he/she is aware that the Owner may be obliged to disclose personal data at the request of public authorities."
+    ],
+    "systemLogsTitle": "System logs and maintenance",
+    "systemLogsDescription": [
+      "For operational and maintenance purposes, this website and any third party services may collect files that record interaction with this website (system logs) and use other personal data (such as IP address) for this purpose."
+    ],
+    "informationNotIncludedTitle": "Information not included in this policy",
+    "informationNotIncludedDescription": [
+      "Further details about the collection or processing of personal data can be requested from the owner at any time. Please refer to the contact information at the beginning of this document."
+    ],
+    "doNotTrackRequestsTitle": "How 'Do Not Track' requests are handled",
+    "doNotTrackRequestsDescription": [
+      "This website does not support Do Not Track requests. To determine whether the third-party services it uses recognize Do Not Track requests, please read their privacy policies."
+    ],
+    "changesToPrivacyPolicyTitle": "Changes to this Privacy Policy",
+    "changesToPrivacyPolicyDescription": [
+      "The Owner reserves the right to change this Privacy Policy at any time by notifying its users on this page and possibly within this website and/or, to the extent technically and legally possible, by sending a notice to users via any contact information available to the Owner. It is strongly recommended that you check this page frequently, noting the date of the last modification, which is indicated at the bottom of the page.",
+      "If the changes affect processing activities carried out on the basis of the User's consent, the Controller shall obtain a new consent from the User, if necessary."
+    ],
+    "definitionsTitle": "Definitions and legal information",
+    "definitionsDescription": [
+      "Personal data (or data)",
+      "Any information that, directly, indirectly, or in combination with other information - including a personal identification number - enables the identification or identifiability of a natural person.",
+      "Usage data",
+      "The information collected automatically through this website (or the third party services used on this website) may include: the IP addresses or domain names of the computers used by the users of this website, the URI (Uniform Resource Identifier) addresses, the time of the request, the method used to submit the request to the server, the size of the file received in response, the numerical code indicating the status of the server's response (successful result, error, etc..), the country of origin, the characteristics of the browser and operating system used by the user, the different times per visit (e.g., the time spent on each page of the website) and the details about the path followed within the website, with particular reference to the order of the pages visited, as well as other parameters about the operating system of the device and/or the IT environment of the user.",
+      "User",
+      "The person who uses this website and who, unless otherwise specified, is identical to the data subject.",
+      "Subject of the data",
+      "The natural person to whom the personal data relates.",
+      "Data processor (or data controller)",
+      "The natural or legal person, public authority, agency or other body that processes personal data on behalf of the Controller as described in this Privacy Policy.",
+      "Data controller (or owner)",
+      "The natural or legal person, public authority, agency or other body which alone or jointly with others determines the purposes and means of the processing of personal data, including the security measures for the operation and use of this website. The data controller, unless otherwise specified, is the owner of this website.",
+      "This website",
+      "The manner in which the User's personal data is collected and processed.",
+      "Service",
+      "The service offered by this website as described in the relevant terms and conditions (if any) and on this website.",
+      "European Union (or EU)",
+      "Unless otherwise indicated, all references in this document to the European Union include all current Member States of the European Union and the European Economic Area.",
+      "Cookies",
+      "Small data sets stored on the user's device."
+    ],
+    "legalInformationTitle": "Legal information",
+    "legalInformationDescription": [
+      "This privacy statement has been prepared based on provisions of several legislations, including Art. 13/14 of Regulation (EU) 2016/679 (General Data Protection Regulation). This privacy statement applies solely to this website, unless otherwise stated in this document."
+    ]
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "visitBlog": "Visit Blog",
+    "goHome": "Go to Home",
+    "helpfulLinks": "You might be looking for:"
+  },
+  "testimonials": {
+    "header": "Development Partners",
+    "title": "What Our Partners Say",
+    "description": "Discover how our partners are using ECOMON to achieve their sustainability goals.",
+    "partners": [
+      {
+        "quote": "EcomonGMBH has transformed our logistics operations, making sustainability a core part of our strategy. The platform's intuitive design and comprehensive features have exceeded our expectations.",
+        "author": "Anna Schmidt",
+        "position": "CEO",
+        "company": "GreenFreight Solutions",
+        "logo": "",
+        "slogan": "Driving sustainable logistics forward",
+        "rating": 5,
+        "logoName": "greenfreight-logo"
+      },
+      {
+        "quote": "Their platform simplified our compliance processes, saving us time and resources. The customer support team is exceptional, always ready to help when needed.",
+        "author": "Markus Weber",
+        "position": "Head of Operations",
+        "company": "EcoTrans GmbH",
+        "logo": "",
+        "slogan": "Efficiency meets sustainability",
+        "rating": 5,
+        "logoName": "ecotrans-logo"
+      },
+      {
+        "quote": "The team at EcomonGMBH provided exceptional support, helping us align with CSRD requirements seamlessly. Their expertise in sustainability compliance is unmatched.",
+        "author": "Sophie Müller",
+        "position": "Sustainability Director",
+        "company": "BlueHorizon Logistics",
+        "logo": "",
+        "slogan": "Sustainable solutions for a better future",
+        "rating": 5,
+        "logoName": "bluehorizon-logo"
+      },
+      {
+        "quote": "Outstanding platform that has revolutionized our supply chain management. The insights and analytics are game-changing.",
+        "author": "Thomas Klein",
+        "position": "Supply Chain Manager",
+        "company": "LogiFlow Systems",
+        "logo": "",
+        "slogan": "Smart logistics for tomorrow",
+        "rating": 5,
+        "logoName": "logiflow-logo"
+      },
+      {
+        "quote": "EcomonGMBH's comprehensive approach to sustainability reporting has made our CSRD compliance effortless.",
+        "author": "Maria Rodriguez",
+        "position": "Environmental Manager",
+        "company": "EcoChain Partners",
+        "logo": "",
+        "slogan": "Building greener supply chains",
+        "rating": 5,
+        "logoName": "ecochain-logo"
+      },
+      {
+        "quote": "The real-time tracking and reporting features have improved our operational efficiency by 40%.",
+        "author": "David Johnson",
+        "position": "Operations Director",
+        "company": "SwiftLogistics",
+        "logo": "",
+        "slogan": "Speed meets sustainability",
+        "rating": 5,
+        "logoName": "swift-logo"
+      }
+    ]
+  }
+}

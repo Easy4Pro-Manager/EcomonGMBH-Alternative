@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" xmlns:v="https://vecta.io/nano">
+    <style>
+        <![CDATA[
+        .B {
+            font-family: Arial, sans-serif
+        }
+
+        .C {
+            font-weight: bold
+        }
+
+        .D {
+            fill: #fff
+        }
+
+        .E {
+            text-anchor: middle
+        }
+
+        .F {
+            filter: url(#B)
+        }
+        ]]>
+    </style>
+    <defs>
+        <filter id="B" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="3" stdDeviation="4" flood-opacity=".2" />
+        </filter>
+        <path id="C" d="M117.5 350l17.4-10v-20l-17.4-10-17.4 10v20z" />
+    </defs>
+    <g fill="#52b6b2" opacity=".1">
+        <path
+            d="M100 320l17.4-10v-20L100 280l-17.4 10v20zm35 0l17.4-10v-20L135 280l-17.4 10v20zm35 0l17.4-10v-20L170 280l-17.4 10v20zm35 0l17.4-10v-20L205 280l-17.4 10v20zm35 0l17.4-10v-20L240 280l-17.4 10v20z" />
+        <use href="#C" />
+        <use href="#C" x="35" />
+        <use href="#C" x="70" />
+        <use href="#C" x="105" />
+        <path
+            d="M100 380l17.4-10v-20L100 340l-17.4 10v20zm35 0l17.4-10v-20L135 340l-17.4 10v20zm35 0l17.4-10v-20L170 340l-17.4 10v20zm35 0l17.4-10v-20L205 340l-17.4 10v20zm35 0l17.4-10v-20L240 340l-17.4 10v20z" />
+    </g>
+    <g transform="translate(225 125)">
+        <path fill="#2c9a8c" d="M0 0h100v100H0z" transform="rotate(45 50 50)" class="F" /><text x="50" y="57"
+            font-size="24" class="B C D E">CSRD</text>
+    </g>
+    <g transform="translate(150 300)">
+        <path fill="#110b44" d="M50 0l45 25v50l-45 25L5 75V25z" class="F" /><text x="50" y="57" font-size="22"
+            class="B C D E">XBRL</text>
+    </g>
+    <g transform="translate(550 350)">
+        <path fill="#52b6b2" d="M50 0l50 38-18 62H18L0 38z" class="F" /><text x="50" y="57" font-size="22"
+            class="B C D E">EFRAG</text>
+    </g>
+    <g transform="translate(525 150)">
+        <circle cx="50" cy="50" r="50" fill="#1d165c" class="F" /><text x="50" y="57" font-size="22"
+            class="B C D E">ESRS</text>
+    </g>
+    <g transform="translate(350 425)">
+        <path fill="#357f9c" d="M20 0h60l20 20v60l-20 20H20L0 80V20z" class="F" /><text x="50" y="47" font-size="18"
+            class="B C D E">ESRS</text><text x="50" y="67" font-size="18" class="B C D E">VSME</text>
+    </g>
+    <g transform="translate(320 225)">
+        <circle cx="40" cy="50" r="40" fill="#4a6da7" opacity=".8" class="F" />
+        <circle cx="80" cy="50" r="40" fill="#419585" opacity=".8" class="F" /><text x="60" y="45" font-size="15"
+            class="B C D E">DOUBLE</text><text x="60" y="65" font-size="15" class="B C D E">MATERIALITY</text>
+    </g>
+    <g stroke="#52b6b2" opacity=".4" fill="none" stroke-dasharray="5,5" stroke-width="2">
+        <path
+            d="M275 175c50 25 45 40 45 50m-45-50c75-25 175-25 250 0m0 25c-25 100-75 150-125 225m-200-75c50 25 125 50 150 75m50 0c50-25 100-25 150-50" />
+        <path
+            d="M200 350c75-50 150-150 325-150m-125 45c50 35 125 55 150 105m-190-75c-40 50-110 50-160 75m200-75c25 75 0 125 0 150" />
+    </g>
+</svg>

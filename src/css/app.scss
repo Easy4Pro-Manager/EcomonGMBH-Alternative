@@ -1,0 +1,154 @@
+// app global css in SCSS form
+@font-face {
+  font-display: swap;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/fonts/montserrat-v30-latin-regular.woff2') format('woff2');
+}
+/* montserrat-500 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  src: url('/fonts/montserrat-v30-latin-500.woff2') format('woff2');
+}
+/* montserrat-600 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  src: url('/fonts/montserrat-v30-latin-600.woff2') format('woff2');
+}
+/* montserrat-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/fonts/montserrat-v30-latin-700.woff2') format('woff2');
+}
+
+// Base Styles
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.page-section {
+  width: 100%;
+
+  h1 {
+    color: white;
+    font-size: 64px;
+    font-weight: 400;
+    margin: 0;
+  }
+
+  h2 {
+    font-size: 34px;
+    font-weight: 700;
+  }
+
+  h3 {
+    font-size: 28px;
+    font-weight: 700;
+  }
+
+  h4 {
+    font-size: 24px;
+    font-weight: 600;
+  }
+
+  p {
+    font-size: 16px;
+    text-align: justify;
+    line-height: 1.6;
+    color: $text-medium;
+  }
+  section {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+  }
+}
+
+.logo-container-2 {
+  align-items: center;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 5px;
+}
+.slogan-container-2 {
+  text-align: center;
+  height: fit-content;
+  width: 100%;
+  font-size: 1rem;
+  color: grey;
+  font-style: italic;
+  margin-bottom: 30px;
+}
+.logo-image-2 {
+  height: auto;
+  width: 180px;
+  opacity: 0.9;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+}
+
+.logo-image-2:hover {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+// Shared Components
+.content-container {
+  align-items: center;
+  background-color: $white;
+  border-radius: $border-radius-md;
+  box-shadow: $shadow-sm;
+  display: flex;
+  flex-direction: row;
+  gap: 5%;
+  justify-content: space-between;
+  margin: 0 auto 30px;
+  padding: 35px;
+  width: 85%;
+  transition: $transition-base;
+}
+
+.text-content {
+  border-left: 4px solid $primary;
+  flex: 1;
+  padding-left: 20px;
+  position: relative;
+}
+
+.section-header {
+  position: relative;
+  margin-bottom: 2.5rem;
+  text-align: center;
+
+  &-accent {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, $primary, $primary-light);
+    border-radius: 2px;
+    margin: 0 auto 1.5rem;
+  }
+}
+
+// Responsive Breakpoints
+@media (width <= 1200px) {
+  .content-container {
+    width: 90%;
+  }
+}
+
+@media (width <= 768px) {
+  .content-container {
+    flex-direction: column;
+  }
+}

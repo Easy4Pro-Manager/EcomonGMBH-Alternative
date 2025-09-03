@@ -1,0 +1,6 @@
+{
+  "extends": "./.quasar/tsconfig.json",
+  "vueCompilerOptions": {
+    "globalTypesPath": "./node_modules/.vue-global-types/index.d.ts"
+  }
+}
